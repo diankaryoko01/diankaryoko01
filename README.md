@@ -1,6 +1,4 @@
 - 👋 Hi, I’m @diankaryoko01
-- 👀 I’m interested in data science
-- 🌱 I’m currently learning machine learning and time series
 - 📫 How to reach me : diankaryoko@gmail.com
 
 <!---
