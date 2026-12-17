@@ -1,7 +1,15 @@
-- 👋 Hi, I’m @diankaryoko01
-- 📫 How to reach me : diankaryoko@gmail.com
+# 👋 Hi, I'm Dian Karyoko
 
-<!---
-diankaryoko01/diankaryoko01 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Quantitative Finance | Mathematical Modelling | Statistical Research
+
+## About Me
+
+- MSc in Mathematical Finance (Distinction), University of Warwick
+- BSc in Statistics (Cum Laude), Universitas Indonesia
+- Currently working at the Bank Indonesia (Central Bank of Indonesia) London Representative Office
+- Over three years of professional experience in data analytics in leading SEA tech companies
+
+## Connect with Me
+
+- [LinkedIn](https://linkedin.com/in/diankaryoko/)
+- 📫 Email: diankaryoko@gmail.com
