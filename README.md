@@ -1,7 +1,5 @@
 # 👋 Hi, I'm Dian Karyoko
 
-Quantitative Finance | Mathematical Modelling | Statistical Research
-
 ## About Me
 
 - MSc in Mathematical Finance (Distinction), University of Warwick
